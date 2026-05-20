@@ -1,0 +1,387 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{514865BC-5384-3031-6FE5-C307EF65D6AC}|METraker.csproj|c:\\users\\racha\\desktop\\miniproject\\metracker\\metraker\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{514865BC-5384-3031-6FE5-C307EF65D6AC}|METraker.csproj|solutionrelative:controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{514865BC-5384-3031-6FE5-C307EF65D6AC}|METraker.csproj|c:\\users\\racha\\desktop\\miniproject\\metracker\\metraker\\controllers\\monthlybudgetcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{514865BC-5384-3031-6FE5-C307EF65D6AC}|METraker.csproj|solutionrelative:controllers\\monthlybudgetcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\Migrations\\20260520092036_AddMonthlyBudgetTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260520092036_AddMonthlyBudgetTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{514865BC-5384-3031-6FE5-C307EF65D6AC}|METraker.csproj|c:\\users\\racha\\desktop\\miniproject\\metracker\\metraker\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{514865BC-5384-3031-6FE5-C307EF65D6AC}|METraker.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{514865BC-5384-3031-6FE5-C307EF65D6AC}|METraker.csproj|c:\\users\\racha\\desktop\\miniproject\\metracker\\metraker\\models\\monthlybudget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{514865BC-5384-3031-6FE5-C307EF65D6AC}|METraker.csproj|solutionrelative:models\\monthlybudget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{514865BC-5384-3031-6FE5-C307EF65D6AC}|METraker.csproj|c:\\users\\racha\\desktop\\miniproject\\metracker\\metraker\\models\\income.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{514865BC-5384-3031-6FE5-C307EF65D6AC}|METraker.csproj|solutionrelative:models\\income.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\Migrations\\20260520084430_UpdateIncomeColumns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260520084430_UpdateIncomeColumns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{514865BC-5384-3031-6FE5-C307EF65D6AC}|METraker.csproj|c:\\users\\racha\\desktop\\miniproject\\metracker\\metraker\\controllers\\incomecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{514865BC-5384-3031-6FE5-C307EF65D6AC}|METraker.csproj|solutionrelative:controllers\\incomecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\Migrations\\20260520082815_AddIncomeTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260520082815_AddIncomeTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{514865BC-5384-3031-6FE5-C307EF65D6AC}|METraker.csproj|c:\\users\\racha\\desktop\\miniproject\\metracker\\metraker\\controllers\\expensecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{514865BC-5384-3031-6FE5-C307EF65D6AC}|METraker.csproj|solutionrelative:controllers\\expensecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{514865BC-5384-3031-6FE5-C307EF65D6AC}|METraker.csproj|c:\\users\\racha\\desktop\\miniproject\\metracker\\metraker\\models\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{514865BC-5384-3031-6FE5-C307EF65D6AC}|METraker.csproj|solutionrelative:models\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{514865BC-5384-3031-6FE5-C307EF65D6AC}|METraker.csproj|c:\\users\\racha\\desktop\\miniproject\\metracker\\metraker\\models\\expense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{514865BC-5384-3031-6FE5-C307EF65D6AC}|METraker.csproj|solutionrelative:models\\expense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{514865BC-5384-3031-6FE5-C307EF65D6AC}|METraker.csproj|c:\\users\\racha\\desktop\\miniproject\\metracker\\metraker\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{514865BC-5384-3031-6FE5-C307EF65D6AC}|METraker.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{514865BC-5384-3031-6FE5-C307EF65D6AC}|METraker.csproj|c:\\users\\racha\\desktop\\miniproject\\metracker\\metraker\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{514865BC-5384-3031-6FE5-C307EF65D6AC}|METraker.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{514865BC-5384-3031-6FE5-C307EF65D6AC}|METraker.csproj|c:\\users\\racha\\desktop\\miniproject\\metracker\\metraker\\metraker.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{514865BC-5384-3031-6FE5-C307EF65D6AC}|METraker.csproj|solutionrelative:metraker.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{514865BC-5384-3031-6FE5-C307EF65D6AC}|METraker.csproj|c:\\users\\racha\\desktop\\miniproject\\metracker\\metraker\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{514865BC-5384-3031-6FE5-C307EF65D6AC}|METraker.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{514865BC-5384-3031-6FE5-C307EF65D6AC}|METraker.csproj|c:\\users\\racha\\desktop\\miniproject\\metracker\\metraker\\migrations\\20260519173932_initialcreation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{514865BC-5384-3031-6FE5-C307EF65D6AC}|METraker.csproj|solutionrelative:migrations\\20260519173932_initialcreation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{514865BC-5384-3031-6FE5-C307EF65D6AC}|METraker.csproj|c:\\users\\racha\\desktop\\miniproject\\metracker\\metraker\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{514865BC-5384-3031-6FE5-C307EF65D6AC}|METraker.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{514865BC-5384-3031-6FE5-C307EF65D6AC}|METraker.csproj|c:\\users\\racha\\desktop\\miniproject\\metracker\\metraker\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{514865BC-5384-3031-6FE5-C307EF65D6AC}|METraker.csproj|solutionrelative:models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{514865BC-5384-3031-6FE5-C307EF65D6AC}|METraker.csproj|c:\\users\\racha\\desktop\\miniproject\\metracker\\metraker\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{514865BC-5384-3031-6FE5-C307EF65D6AC}|METraker.csproj|solutionrelative:migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{514865BC-5384-3031-6FE5-C307EF65D6AC}|METraker.csproj|c:\\users\\racha\\desktop\\miniproject\\metracker\\metraker\\migrations\\20260519173037_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{514865BC-5384-3031-6FE5-C307EF65D6AC}|METraker.csproj|solutionrelative:migrations\\20260519173037_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{514865BC-5384-3031-6FE5-C307EF65D6AC}|METraker.csproj|c:\\users\\racha\\desktop\\miniproject\\metracker\\metraker\\migrations\\20260520042319_addexpensetable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{514865BC-5384-3031-6FE5-C307EF65D6AC}|METraker.csproj|solutionrelative:migrations\\20260520042319_addexpensetable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAUwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T16:10:16.914Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MonthlyBudgetController.cs",
+              "DocumentMoniker": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\Controllers\\MonthlyBudgetController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MonthlyBudgetController.cs",
+              "ToolTip": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\Controllers\\MonthlyBudgetController.cs",
+              "RelativeToolTip": "Controllers\\MonthlyBudgetController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T09:21:53.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20260520092036_AddMonthlyBudgetTable.cs",
+              "DocumentMoniker": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\Migrations\\20260520092036_AddMonthlyBudgetTable.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260520092036_AddMonthlyBudgetTable.cs",
+              "ToolTip": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\Migrations\\20260520092036_AddMonthlyBudgetTable.cs",
+              "RelativeToolTip": "Migrations\\20260520092036_AddMonthlyBudgetTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T09:20:36.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20260520082815_AddIncomeTable.cs",
+              "DocumentMoniker": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\Migrations\\20260520082815_AddIncomeTable.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260520082815_AddIncomeTable.cs",
+              "ToolTip": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\Migrations\\20260520082815_AddIncomeTable.cs",
+              "RelativeToolTip": "Migrations\\20260520082815_AddIncomeTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T08:28:15.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoginModel.cs",
+              "DocumentMoniker": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\Models\\LoginModel.cs",
+              "RelativeDocumentMoniker": "Models\\LoginModel.cs",
+              "ToolTip": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\Models\\LoginModel.cs",
+              "RelativeToolTip": "Models\\LoginModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T17:50:08.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "Controllers\\DashboardController.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAAwE4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T07:51:44.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IncomeController.cs",
+              "DocumentMoniker": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\Controllers\\IncomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\IncomeController.cs",
+              "ToolTip": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\Controllers\\IncomeController.cs",
+              "RelativeToolTip": "Controllers\\IncomeController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwE8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T08:29:27.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Income.cs",
+              "DocumentMoniker": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\Models\\Income.cs",
+              "RelativeDocumentMoniker": "Models\\Income.cs",
+              "ToolTip": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\Models\\Income.cs",
+              "RelativeToolTip": "Models\\Income.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T16:17:22.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MonthlyBudget.cs",
+              "DocumentMoniker": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\Models\\MonthlyBudget.cs",
+              "RelativeDocumentMoniker": "Models\\MonthlyBudget.cs",
+              "ToolTip": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\Models\\MonthlyBudget.cs",
+              "RelativeToolTip": "Models\\MonthlyBudget.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAAAoAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T16:17:51.149Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T15:55:09.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20260520084430_UpdateIncomeColumns.cs",
+              "DocumentMoniker": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\Migrations\\20260520084430_UpdateIncomeColumns.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260520084430_UpdateIncomeColumns.cs",
+              "ToolTip": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\Migrations\\20260520084430_UpdateIncomeColumns.cs",
+              "RelativeToolTip": "Migrations\\20260520084430_UpdateIncomeColumns.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T08:44:31.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ExpenseController.cs",
+              "DocumentMoniker": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\Controllers\\ExpenseController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ExpenseController.cs",
+              "ToolTip": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\Controllers\\ExpenseController.cs",
+              "RelativeToolTip": "Controllers\\ExpenseController.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAzwDwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T17:10:06.939Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Expense.cs",
+              "DocumentMoniker": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\Models\\Expense.cs",
+              "RelativeDocumentMoniker": "Models\\Expense.cs",
+              "ToolTip": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\Models\\Expense.cs",
+              "RelativeToolTip": "Models\\Expense.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T15:54:23.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAsAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T15:48:50.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-19T16:05:29.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "20260520042319_AddExpenseTable.cs",
+              "DocumentMoniker": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\Migrations\\20260520042319_AddExpenseTable.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260520042319_AddExpenseTable.cs",
+              "ToolTip": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\Migrations\\20260520042319_AddExpenseTable.cs",
+              "RelativeToolTip": "Migrations\\20260520042319_AddExpenseTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T04:23:20.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "METraker.csproj",
+              "DocumentMoniker": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\METraker.csproj",
+              "RelativeDocumentMoniker": "METraker.csproj",
+              "ToolTip": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\METraker.csproj",
+              "RelativeToolTip": "METraker.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-20T05:50:45.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20260519173932_Initialcreation.cs",
+              "DocumentMoniker": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\Migrations\\20260519173932_Initialcreation.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260519173932_Initialcreation.cs",
+              "ToolTip": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\Migrations\\20260519173932_Initialcreation.cs",
+              "RelativeToolTip": "Migrations\\20260519173932_Initialcreation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T17:39:32.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAIBJwEoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T17:40:34.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20260519173037_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\Migrations\\20260519173037_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260519173037_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\Migrations\\20260519173037_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20260519173037_InitialCreate.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T17:30:37.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Models\\Category.cs",
+              "ToolTip": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\Models\\Category.cs",
+              "RelativeToolTip": "Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T16:15:55.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Migrations\\AppDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\racha\\Desktop\\MiniProject\\METracker\\METraker\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "Migrations\\AppDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T17:27:12.936Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
